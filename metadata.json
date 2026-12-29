@@ -1,0 +1,8 @@
+{
+  "name": "Přítmí – Návrat Pána zla",
+  "description": "Temné fantasy 2D top-down pixelartové akční RPG pro mobilní telefony i počítače s 3 třídami, craftováním, stromy schopností, 5 biomy a souboji s bossy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
